@@ -181,11 +181,11 @@ function changeThemeColor(color) {
  */
 function randomGradient() {
     const colors = [
-        ['#6366f1', '#8b5cf6'],
-        ['#ec4899', '#f43f5e'],
-        ['#14b8a6', '#06b6d4'],
-        ['#f59e0b', '#ef4444'],
-        ['#10b981', '#3b82f6']
+        ['#ff8fab', '#ffc1d1'],
+        ['#ffecd2', '#fcb69f'],
+        ['#a1c4fd', '#c2e9fb'],
+        ['#d4fc79', '#96e6a1'],
+        ['#e0c3fc', '#8ec5fc']
     ];
     
     const randomColor = colors[Math.floor(Math.random() * colors.length)];

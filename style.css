@@ -5,30 +5,30 @@
 
 :root {
     /* 主要顏色 */
-    --primary-color: #4d103c;        /* 主色調：紫藍色 */
-    --primary-hover: #4f46e5;        /* 主色調懸停效果 */
-    --secondary-color: #f3f4f6;      /* 次要背景色：淺灰色 */
+    --primary-color: #ff8fab;        /* 主色調：粉紅色 */
+    --primary-hover: #fb6f92;        /* 主色調懸停效果 */
+    --secondary-color: #fff0f3;      /* 次要背景色：極淡粉色 */
     
     /* 文字顏色 */
-    --text-primary: #1f2937;         /* 主要文字：深灰色 */
-    --text-secondary: #6b7280;       /* 次要文字：中灰色 */
+    --text-primary: #5c4d4d;         /* 主要文字：深粉褐色 */
+    --text-secondary: #8c7a7a;       /* 次要文字：中粉褐色 */
     --text-light: #ffffff;           /* 淺色文字：白色 */
     
     /* 背景顏色 */
     --bg-primary: #ffffff;           /* 主要背景：白色 */
-    --bg-secondary: #f9fafb;         /* 次要背景：淺灰色 */
-    --bg-dark: #111827;              /* 深色背景 */
+    --bg-secondary: #fff0f3;         /* 次要背景：極淡粉色 */
+    --bg-dark: #4d103c;              /* 深色背景 */
     
     /* 陰影效果 */
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
-    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
-    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
-    --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+    --shadow-sm: 0 1px 2px rgba(255, 143, 171, 0.1);
+    --shadow-md: 0 4px 6px rgba(255, 143, 171, 0.15);
+    --shadow-lg: 0 10px 15px rgba(255, 143, 171, 0.2);
+    --shadow-xl: 0 20px 25px rgba(255, 143, 171, 0.25);
     
     /* 圓角大小 */
-    --radius-sm: 6px;
-    --radius-md: 12px;
-    --radius-lg: 20px;
+    --radius-sm: 12px;
+    --radius-md: 24px;
+    --radius-lg: 40px;
     
     /* 動畫時間 */
     --transition-fast: 0.2s;
@@ -60,7 +60,7 @@ body.dark-mode {
 
 /* 整個網頁的基本設定 */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Quicksand', 'Varela Round', 'Noto Sans TC', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     color: var(--text-primary);
     background-color: var(--bg-primary);
@@ -165,7 +165,7 @@ html {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: linear-gradient(135deg, var(--primary-color) 0%, #8b5cf6 100%);
+    background: linear-gradient(135deg, #ff8fab 0%, #ffc1d1 100%);
     color: var(--text-light);
 }
 
